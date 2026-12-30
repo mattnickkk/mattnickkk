@@ -1,16 +1,41 @@
-## Hi there 👋
+# Hi, I’m Mattia Messina
 
-<!--
-**mattnickkk/mattnickkk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a Computer Science student at the University of Calabria. I’m looking for my first role as a **Junior Software Developer** in Italy.
 
-Here are some ideas to get you started:
+I enjoy building software around everyday problems, from coordinating two busy schedules to finding enough players for a football match. I work mainly with Java, TypeScript and SQL.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Selected projects
+
+### [Plouple](https://github.com/mattnickkk/plouple) · Shared calendar
+
+I built a mobile-first web app that lets two people keep separate schedules and plan time together. It works offline and syncs changes across devices. I added a daily to-do list so users can see what needs doing alongside scheduled events.
+
+**TypeScript · React · Firebase**  
+[Daily to-do list commit](https://github.com/mattnickkk/plouple/commit/a8db9375e2083e5656e66e0148c7ee685c1cec54)
+
+### [Match 4 You](https://github.com/mattnickkk/PROGETTO_UID_FALVO_MESSINA) · Football match organizer
+
+Playing competitive football gave me a practical problem to solve. How do you put together evenly matched teams? I developed a weighted matching algorithm to pair players of similar ability and worked on the desktop app for creating matches and managing sign-ups.
+
+**Java · JavaFX · Oracle Database**  
+[My commits](https://github.com/mattnickkk/PROGETTO_UID_FALVO_MESSINA/commits/main/?author=mattnickkk)
+
+## Team projects
+
+### CinePop · Film discovery
+
+I integrated CineBot, an AI assistant that recommends films through chat. I also built an interactive map of nearby cinemas and added a personal watchlist so users could save films for later.
+
+**Angular · Spring Boot · PostgreSQL**
+
+### Itinera · Travel booking
+
+In a team of four, I was responsible for the entire booking system. I built the flow that lets users check seat availability, book a trip and manage their reservations from their profile.
+
+**Android · Spring Boot · REST APIs · JWT · Docker**
+
+## Background
+
+- **Education** — BSc in Computer Science, University of Calabria · Expected April 2027
+- **Other languages and tools** — Python, C++, Kotlin, Git and GitHub
+- **Spoken languages** — Italian (native) and English (B2)
